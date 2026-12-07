@@ -20,3 +20,12 @@ The upstream branch f8-unconditional-euler-ci was independently observed at the 
 ## Limitations
 
 This is a report-parser assessment, not a new Lean execution or a proof invalidation. Strict parsing is a proposed policy. The tested cases do not establish robustness against arbitrary fabricated logs. In particular the parser counts anchored recognized report starts; mixed anchored and unanchored records, marker spoofing, and broader log grammar are outside the tested scope. Raw comparative JSON publication and review remain pending. No upstream pull request submitted yet.
+
+## Final comparative replay (supersedes candidate scope above, preserves earlier observations)
+
+Final candidate: 35f0f82753f293e545d60ae0d3ea0f7a1405b372
+Final probe: 5b3598655c32ef63877191be9a7c97af1572e68a
+
+Operator-reported VPS results: 17/17 unit tests, original checker 8/15 (7 policy mismatches), candidate 15/15 (0 policy mismatches), candidate exit 0. The two added cases address mixed anchored and unanchored target report occurrences in either order. Both genuine CI records are included in the comparative suite.
+
+GitHub comparison independently confirmed on December 7: upstream base unchanged; candidate four commits ahead, zero behind, two Python files only, 89 insertions and 3 deletions. The prior mixed-report limitation is addressed for the tested variants. Arbitrary log fabrication, marker spoofing and other untested grammar variants remain outside this assessment. No new Lean execution. External acceptance PENDING; raw JSON sealing/publication pending.
