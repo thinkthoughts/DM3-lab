@@ -20,6 +20,7 @@ BAD = "'" + TARGET + "' depends on axioms: [propext, sorryAx]"
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("evidence_dir", type=Path)
+    parser.add_argument("--candidate", type=Path, help="Evaluate a candidate checker instead of the archived original")
     args = parser.parse_args()
     for name, digest in PINS.items():
         data = (args.evidence_dir / name).read_bytes()
@@ -30,6 +31,9 @@ def main():
         final = z.read("F8Final.out").decode("utf-8")
     with zipfile.ZipFile(args.evidence_dir / "final-receipt.zip") as z:
         verify = z.read("F8Verify.out").decode("utf-8")
+    if args.candidate is not None:
+        checker = args.candidate.read_bytes()
+    conflict = "'" + TARGET + "' depends on axioms: [propext, Unauthorized.test]"
     if final.count(GOOD) != 1:
         raise SystemExit("Unexpected baseline report")
     cases = [
@@ -40,6 +44,8 @@ def main():
         ("duplicate-identical", "final", final + "\n" + GOOD + "\n", 1),
         ("duplicate-conflicting-after", "final", final + "\n" + BAD + "\n", 1),
         ("duplicate-conflicting-before", "final", final.replace(GOOD, BAD+"\n"+GOOD), 1),
+        ("conflict-without-sorry-after", "final", final + "\n" + conflict + "\n", 1),
+        ("conflict-without-sorry-before", "final", final.replace(GOOD, conflict+"\n"+GOOD), 1),
         ("empty-list-entry", "final", final.replace(GOOD, GOOD.replace("propext,", "propext,,")), 1),
         ("duplicate-axiom-entry", "final", final.replace(GOOD, GOOD.replace("propext,", "propext, propext,")), 1),
         ("unanchored-report", "final", final.replace(GOOD, "untrusted prefix " + GOOD), 1),
