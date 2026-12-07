@@ -1,0 +1,19 @@
+{
+  "acceptance": "PENDING",
+  "additional_environment_declarations": 224,
+  "axiom_policy": "PASS",
+  "by_module": {
+    "Correspondence": 35,
+    "IdealRows": 31,
+    "PartitionLists": 40,
+    "Peeling": 50,
+    "Recursion": 51,
+    "ShiftedWindow": 94,
+    "StatementCoverage": 37,
+    "TwoValue": 35
+  },
+  "environment_declarations": 373,
+  "exact_axiom_set_matches": 149,
+  "public_targets": 149,
+  "status": "PASS"
+}

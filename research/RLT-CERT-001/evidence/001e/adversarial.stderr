@@ -1,0 +1,24 @@
+test_01_original (__main__.EvidenceTests) ... ok
+test_02_order_independence (__main__.EvidenceTests) ... ok
+test_03_missing_report (__main__.EvidenceTests) ... ok
+test_04_duplicate_report (__main__.EvidenceTests) ... ok
+test_05_wrong_name (__main__.EvidenceTests) ... ok
+test_06_disallowed_axiom (__main__.EvidenceTests) ... ok
+test_07_allowed_but_wrong_axiom_set (__main__.EvidenceTests) ... ok
+test_08_duplicate_axiom (__main__.EvidenceTests) ... ok
+test_09_rejected_target (__main__.EvidenceTests) ... ok
+test_10_wrong_policy (__main__.EvidenceTests) ... ok
+test_11_wrong_candidate (__main__.EvidenceTests) ... ok
+test_12_duplicate_manifest_target (__main__.EvidenceTests) ... ok
+test_13_missing_census_record (__main__.EvidenceTests) ... ok
+test_14_duplicate_census_record (__main__.EvidenceTests) ... ok
+test_15_wrong_owner (__main__.EvidenceTests) ... ok
+test_16_wrong_total (__main__.EvidenceTests) ... ok
+test_17_malformed_record (__main__.EvidenceTests) ... ok
+test_18_duplicate_json_key (__main__.EvidenceTests) ... ok
+test_19_unexpected_census_text (__main__.EvidenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.024s
+
+OK

@@ -1,0 +1,1319 @@
+{
+  "ok": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "targets": [
+    {
+      "name": "RltLg.Valid",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.ThreeChain",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.BadDiagonal",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Isolated",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.no_three_chain",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.no_bad_diagonal",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.canonical",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.canonical_valid",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.valid_exists_iff",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.forced_lower",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.forced_upper",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Free",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Assignments",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.forced_eq_canonical",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.extendAssignment",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.extend_valid",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.assignmentEquiv",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.V",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.V_zero_of_obstruction",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.V_eq_pow",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.lemma_4_1",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.Box",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.Before",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.rank",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.Diagram",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.StrictPartition",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.Valid",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.Assignments",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.rank_strict",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.rank_witness",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.Staircase",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.chain_lower_bound",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.necessary_window",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.exists_iff_window",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.valid_mono",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.assignmentEmbedding",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.row_end_mono",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.diagram_downward",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.pathBox",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.path_rank",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.path_before",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.staircase_of_box",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.diagram_window",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.height",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.rank_le_height",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.height_attained",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.chain_length_le",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.height_staircase",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.diagramEmbedding",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.diagramFinite",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.boundedEmbedding",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.assignmentsFinite",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.N",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.N_mono",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.N_pos_iff",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Window.N_empty",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.Valid",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.TwoValid",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.Lower",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.cut",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.cut_lower",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.restrictD",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.peel_lower",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.peel_upper",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.glue",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.glue_valid",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.cut_glue",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.glue_peel",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.Ideals",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.Assignments",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.TwoAssignments",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.Fibers",
+      "ok": true,
+      "axioms": [
+        "propext"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.splitAssignment",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.joinAssignment",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.join_split",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.split_join",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.peelingEquiv",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.idealsFinite",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.assignmentsFinite",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.twoAssignmentsFinite",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Peeling.peeling_count",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.Box",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.Triangle",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.Downward",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.Rows",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.StrictRows",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.rows_triangle",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.rows_downward",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.rowLength",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.rowLength_le_of_bound",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.member_le_rowLength",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.positive_row_endpoint",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.rows_reconstruct",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.extracted_strict",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.rows_injective",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.rowLength_mono",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.IdealRows.rowLength_zero_of_ge",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.diagonal",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.before_iff_lt",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.window_valid_iff",
+      "ok": true,
+      "axioms": [
+        "propext"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.windowEquiv",
+      "ok": true,
+      "axioms": [
+        "propext"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.twoEquiv",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.N_correspondence",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.V_correspondence",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.idealImage",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.idealImage_subset",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.idealImage_downward",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.idealImage_triangle",
+      "ok": true,
+      "axioms": [
+        "propext"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.idealImage_bound",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.ideal_rows",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Correspondence.diagram_peeling",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.supportLength",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.positive_iff_lt_support",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.toList",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.toList_strict",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.toList_diagram",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.diagram_injective_strict",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.Subpartitions",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.idealToPartition",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.partitionToIdeal",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.partition_image",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.idealToPartition_diagram",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.PartitionLists.idealPartitionEquiv",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Recursion.skew",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.Recursion.lowerOrderEquiv",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Recursion.upperOrderEquiv",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Recursion.validOrderEquiv",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Recursion.twoOrderEquiv",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Recursion.lower_count",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Recursion.upper_count",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Recursion.subpartitionsFinite",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.Recursion.lemma_4_2",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.OrdinaryValid",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.OrdinaryAssignments",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.ordinaryEmbedding",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.ordinaryFinite",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.OmegaStrict",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.ordinary_rank_witness",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.ordinary_chain_bound",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.ordinary_exists_iff",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.ordinary_pos_iff",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.ordinary_mono",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.ordinary_empty",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.UpperIn",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.diagonal_predecessor",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.V_empty_type",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.V_self_skew",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.fullPartition",
+      "ok": true,
+      "axioms": [],
+      "error": null
+    },
+    {
+      "name": "RltLg.StatementCoverage.lemma_4_2_separated",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "targets": [
+    {
+      "name": "EDcert.good_of_sq_add_sq",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "EDcert.chunk_sound",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "EDcert.euler_finite_k",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "EDcert.euler_1747_of_H31gt3_k",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    },
+    {
+      "name": "EDb9k.euler_1747_of_hprime_k",
+      "ok": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "error": null
+    }
+  ]
+}

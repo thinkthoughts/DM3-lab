@@ -1,0 +1,21 @@
+{
+  "ok": false,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "targets": [
+    {
+      "name": "EDb9.euler_1747_of_hprime",
+      "ok": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound",
+        "Euler1747.allOk_true._native.native_decide.ax_1_1"
+      ],
+      "error": "disallowed axioms: Euler1747.allOk_true._native.native_decide.ax_1_1"
+    }
+  ]
+}
