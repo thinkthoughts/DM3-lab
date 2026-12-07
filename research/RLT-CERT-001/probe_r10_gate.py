@@ -46,6 +46,8 @@ def main():
         ("duplicate-conflicting-before", "final", final.replace(GOOD, BAD+"\n"+GOOD), 1),
         ("conflict-without-sorry-after", "final", final + "\n" + conflict + "\n", 1),
         ("conflict-without-sorry-before", "final", final.replace(GOOD, conflict+"\n"+GOOD), 1),
+        ("mixed-unanchored-after", "final", final + "\n" + "prefix " + conflict + "\n", 1),
+        ("mixed-unanchored-before", "final", final.replace(GOOD, "prefix "+GOOD+"\n"+GOOD), 1),
         ("empty-list-entry", "final", final.replace(GOOD, GOOD.replace("propext,", "propext,,")), 1),
         ("duplicate-axiom-entry", "final", final.replace(GOOD, GOOD.replace("propext,", "propext, propext,")), 1),
         ("unanchored-report", "final", final.replace(GOOD, "untrusted prefix " + GOOD), 1),
